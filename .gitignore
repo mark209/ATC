@@ -1,0 +1,7 @@
+node_modules
+.next
+out
+atc-*.log
+atc-*.err
+*.tsbuildinfo
+.env*.local
